@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QueryCraft AI Agent — FrameCraft Studio</title>
+  <link rel="icon" type="image/png" href="/static/assets/icon.png?v=3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/static/style.css?v=3" />
+</head>
+<body>
+  <!-- Photography & Videography Studio Background Visuals -->
+  <div class="studio-scene" aria-hidden="true">
+    <div class="glow-orb glow-a"></div>
+    <div class="glow-orb glow-b"></div>
+
+    <!-- Decorative Photography & Camera Graphics -->
+    <div class="photo-cards-layer">
+      <div class="studio-photo-tile tile-1">
+        <img
+          src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=70"
+          alt=""
+        />
+        <span>DSLR &amp; Cinema Gear</span>
+      </div>
+      <div class="studio-photo-tile tile-2">
+        <img
+          src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=600&q=70"
+          alt=""
+        />
+        <span>Studio Lighting</span>
+      </div>
+      <div class="studio-photo-tile tile-3">
+        <img
+          src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=70"
+          alt=""
+        />
+        <span>Outdoor &amp; Films</span>
+      </div>
+    </div>
+
+    <!-- Camera Lens & Viewfinder SVG Graphics -->
+    <svg class="camera-graphic lens-top" viewBox="0 0 220 220" fill="none">
+      <circle cx="110" cy="110" r="98" stroke="#1677FF" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="7 6" />
+      <circle cx="110" cy="110" r="72" stroke="#4F1CE0" stroke-opacity="0.25" stroke-width="1.5" />
+      <circle cx="110" cy="110" r="42" stroke="#1677FF" stroke-opacity="0.32" stroke-width="1.5" />
+      <path d="M110 6V26M110 194V214M6 110H26M194 110H214" stroke="#4F1CE0" stroke-opacity="0.35" stroke-width="1.8" />
+    </svg>
+
+    <svg class="camera-graphic viewfinder-frame" viewBox="0 0 240 160" fill="none">
+      <path d="M28 8H8V28M212 8H232V28M28 152H8V132M212 152H232V132" stroke="#1677FF" stroke-opacity="0.4" stroke-width="2.2" stroke-linecap="round" />
+      <circle cx="120" cy="80" r="24" stroke="#4F1CE0" stroke-opacity="0.28" stroke-width="1.5" />
+      <line x1="108" y1="80" x2="132" y2="80" stroke="#4F1CE0" stroke-opacity="0.35" stroke-width="1.4" />
+      <line x1="120" y1="68" x2="120" y2="92" stroke="#4F1CE0" stroke-opacity="0.35" stroke-width="1.4" />
+    </svg>
+  </div>
+
+  <div class="app-shell">
+    <!-- Left Studio Sidebar -->
+    <aside class="sidebar" id="studioSidebar">
+      <div class="sidebar-header-box">
+        <img src="/static/assets/logo.png?v=3" alt="QueryCraft Logo" class="sidebar-logo" />
+        <div class="agent-badge-row">
+          <span class="live-dot"></span>
+          <span class="agent-badge-text">AI STUDIO AGENT • ACTIVE</span>
+        </div>
+        <p class="sidebar-subtext">
+          Official FAQ Assistant for <strong>FrameCraft Studio</strong> (Photography, Videography &amp; Reels).
+        </p>
+      </div>
+
+      <nav class="topic-list" aria-label="Studio Topics">
+        <div class="topic-heading">QUICK STUDIO TOPICS</div>
+        <button type="button" class="topic-btn active" data-query="What is your name and what is your studio name?">
+          <span>✦</span> Studio &amp; Agent Identity
+        </button>
+        <button type="button" class="topic-btn" data-query="How can we reach out to you or contact FrameCraft Studio?">
+          <span>📞</span> Contact &amp; Reach Out
+        </button>
+        <button type="button" class="topic-btn" data-query="In which city is your office located and where is your studio?">
+          <span>📍</span> Office &amp; City Location
+        </button>
+        <button type="button" class="topic-btn" data-query="Are you an individual photographer or a full creative team?">
+          <span>🎬</span> Team vs Individual
+        </button>
+        <button type="button" class="topic-btn" data-query="Do you have both male and female photographers and videographers?">
+          <span>📸</span> Male &amp; Female Crew
+        </button>
+        <button type="button" class="topic-btn" data-query="What is your starting price range for photography and videography?">
+          <span>💎</span> Starting Pricing
+        </button>
+        <button type="button" class="topic-btn" data-query="How long does it take to receive the edited photos and videos?">
+          <span>⏱</span> Delivery &amp; RAW Files
+        </button>
+      </nav>
+
+      <div class="sidebar-status">
+        <span class="status-dot" id="statusDot"></span>
+        <span id="statusText">Checking Agent...</span>
+      </div>
+    </aside>
+
+    <!-- Right Agent Workspace -->
+    <section class="agent-workspace">
+      <header class="agent-header">
+        <div class="header-left">
+          <button type="button" class="menu-toggle" id="mobileMenuBtn" aria-label="Open Topics">☰</button>
+          <img src="/static/assets/logo.png?v=3" alt="QueryCraft" class="mobile-logo" />
+          <div class="agent-identity">
+            <span class="agent-role-pill">📷 PHOTOGRAPHY &amp; VIDEOGRAPHY AGENT</span>
+            <h1>QueryCraft Agent — FrameCraft Studio</h1>
+          </div>
+        </div>
+        <div class="header-right">
+          <button type="button" class="ghost-btn" id="sampleShowcaseBtn">🎥 Packages &amp; Shoots</button>
+          <button type="button" class="ghost-btn" id="clearChatBtn">↻ New Chat</button>
+        </div>
+      </header>
+
+      <!-- Prompt Chips -->
+      <div class="chips-bar">
+        <button type="button" class="chip-btn" data-query="What is your name and what is your studio name?">
+          Who are you?
+        </button>
+        <button type="button" class="chip-btn" data-query="How can we reach out to you or contact FrameCraft Studio?">
+          How to reach out?
+        </button>
+        <button type="button" class="chip-btn" data-query="In which city is your office located?">
+          Office city?
+        </button>
+        <button type="button" class="chip-btn" data-query="What is your starting price range for photography and videography?">
+          Starting price?
+        </button>
+        <button type="button" class="chip-btn" data-query="Do you have both male and female photographers and videographers?">
+          Female / Male crew?
+        </button>
+      </div>
+
+      <!-- Chat Messages Container -->
+      <div class="chat-feed" id="messagesFeed" role="log" aria-live="polite">
+        <div class="msg-row bot">
+          <div class="msg-avatar bot-av">
+            <img src="/static/assets/icon.png?v=3" alt="QueryCraft" />
+          </div>
+          <div class="msg-bubble bot-bub">
+            <div class="msg-meta">
+              <strong>QueryCraft Agent</strong>
+              <span class="meta-badge">FrameCraft Studio</span>
+            </div>
+            <p>
+              Assalam-o-Alaikum! I’m <strong>QueryCraft</strong>, the dedicated FAQ Agent for
+              <strong>FrameCraft Studio</strong>. Ask me anything below — studio name, contact info,
+              Lahore office location, creative team, male/female photographers, starting packages, or delivery times!
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Question Input Bar -->
+      <form class="input-dock" id="chatForm">
+        <input
+          type="text"
+          id="userInput"
+          placeholder="Type your question for FrameCraft Studio agent (e.g., starting price, office city, contact)..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit" class="submit-btn" id="sendBtn">
+          <span>Ask Agent</span>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </form>
+    </section>
+  </div>
+
+  <script src="/static/script.js?v=3"></script>
+</body>
+</html>

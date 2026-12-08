@@ -1,0 +1,231 @@
+[
+  {
+    "id": 1,
+    "category": "brand_intro",
+    "question": "Who are you and what is FrameCraft Studio?",
+    "keywords": ["who are you", "about", "brand", "framecraft", "studio", "agency", "company"],
+    "answer": "FrameCraft Studio is a creative photography and videography agency specializing in capturing weddings, events, brand campaigns, portraits, and social media visual content."
+  },
+  {
+    "id": 2,
+    "category": "contact_location",
+    "question": "Where is your studio located and what is your address?",
+    "keywords": ["where", "location", "address", "office", "studio", "city", "visit"],
+    "answer": "Our main studio is located at Suite 204, Creative Avenue, Gulberg III, Lahore, Pakistan. You can visit us by booking a prior appointment."
+  },
+  {
+    "id": 3,
+    "category": "contact_location",
+    "question": "What is your phone number and how can I contact you?",
+    "keywords": ["phone", "number", "contact", "call", "whatsapp", "email", "reach"],
+    "answer": "You can reach us on phone or WhatsApp at +92-300-1234567, or email us at hello@framecraftstudio.pk for bookings and inquiries."
+  },
+  {
+    "id": 4,
+    "category": "hours",
+    "question": "What are your studio working hours?",
+    "keywords": ["hours", "timing", "open", "close", "working days", "schedule", "time"],
+    "answer": "Our studio and support team are available Monday to Saturday from 11:00 AM to 8:00 PM. Event shoots are covered on weekends as well."
+  },
+  {
+    "id": 5,
+    "category": "photography_types",
+    "question": "What types of photography do you specialize in?",
+    "keywords": ["types", "kind of photography", "wedding", "portrait", "product", "event", "fashion", "corporate"],
+    "answer": "We cover wedding and event photography, corporate events, fashion and personal portraits, e-commerce product shoots, and commercial brand campaigns."
+  },
+  {
+    "id": 6,
+    "category": "services",
+    "question": "What services does your photography and videography agency offer?",
+    "keywords": ["services", "offer", "photography", "videography", "shoot", "reels", "editing"],
+    "answer": "We offer full-day photography and videography coverage, cinematic highlight films, product shoots, vertical social media reels, drone coverage, and professional post-production editing."
+  },
+  {
+    "id": 7,
+    "category": "booking",
+    "question": "How can I book a shoot and how far in advance should I reserve?",
+    "keywords": ["book", "booking", "advance", "reserve", "date", "appointment"],
+    "answer": "You can book via WhatsApp, phone, or our website inquiry form. We recommend booking 2 to 3 weeks in advance for regular shoots and 1 to 2 months ahead for weddings or large events."
+  },
+  {
+    "id": 8,
+    "category": "pricing",
+    "question": "How much do your packages cost and what is included?",
+    "keywords": ["price", "pricing", "cost", "charges", "package", "fees", "rates", "budget"],
+    "answer": "Our package prices depend on shoot hours, team size, equipment requirements, and editing scope. Every package includes shoot coverage, professional color grading, and high-resolution edited deliverables."
+  },
+  {
+    "id": 9,
+    "category": "booking",
+    "question": "Do you require an advance deposit to confirm a booking?",
+    "keywords": ["deposit", "advance payment", "confirm", "booking fee", "pay", "payment"],
+    "answer": "Yes, a 40% advance deposit is required to lock in your shoot date, while the remaining balance is payable upon delivery of the final edited files."
+  },
+  {
+    "id": 10,
+    "category": "delivery",
+    "question": "How long does it take to receive the edited photos and videos?",
+    "keywords": ["delivery", "turnaround", "how long", "edited", "photos", "videos", "days"],
+    "answer": "Edited photos are typically delivered within 5 to 7 business days, whereas edited videos and complete event albums take 1 to 3 weeks depending on project size."
+  },
+  {
+    "id": 11,
+    "category": "deliverables",
+    "question": "Do you provide raw unedited photos and video footage?",
+    "keywords": ["raw", "unedited", "footage", "original files", "unprocessed"],
+    "answer": "Our standard packages include professionally edited and color-graded files. However, raw unedited files can be provided as an optional add-on if requested before the shoot."
+  },
+  {
+    "id": 12,
+    "category": "revisions",
+    "question": "Are revisions included if I want changes in my photos or video?",
+    "keywords": ["revision", "revisions", "edit again", "changes", "modify", "retouch"],
+    "answer": "Yes, all packages include up to two free rounds of revisions for minor retouching, music adjustments, or pacing tweaks after the first draft is shared."
+  },
+  {
+    "id": 13,
+    "category": "location",
+    "question": "Do you travel to other cities or outdoor locations for shoots?",
+    "keywords": ["travel", "outdoor", "out of city", "destination", "venue", "other cities"],
+    "answer": "Yes, we travel across Pakistan for destination weddings, outdoor shoots, and commercial projects. Travel and accommodation charges are shared transparently in advance."
+  },
+  {
+    "id": 14,
+    "category": "social_media",
+    "question": "Can you shoot vertical reels and content for Instagram or TikTok?",
+    "keywords": ["reels", "instagram", "tiktok", "vertical", "shorts", "social media"],
+    "answer": "Yes, we create vertical 9:16 reels, behind-the-scenes clips, and short promotional videos tailored specifically for Instagram, TikTok, and YouTube Shorts."
+  },
+  {
+    "id": 15,
+    "category": "policy",
+    "question": "What is your cancellation or rescheduling policy?",
+    "keywords": ["reschedule", "cancel", "cancellation", "postpone", "change date", "refund"],
+    "answer": "You can reschedule your shoot free of charge if you inform us at least 7 days before the event, subject to date availability. Advance deposits are non-refundable once production prep starts."
+  },
+
+  {
+    "id": "faq-16",
+    "category": "identity",
+    "question": "What is your name and what is your studio name?",
+    "keywords": [
+      "your name",
+      "who are you",
+      "studio name",
+      "company name",
+      "brand name",
+      "querycraft",
+      "framecraft",
+      "what is this website",
+      "introduce yourself"
+    ],
+    "answer": "I'm QueryCraft, the virtual FAQ assistant for FrameCraft Studio — a creative photography and videography agency specializing in weddings, portraits, brand shoots, and cinematic reels."
+  },
+  {
+    "id": "faq-17",
+    "category": "contact",
+    "question": "How can we reach out to you or contact FrameCraft Studio?",
+    "keywords": [
+      "reach out",
+      "reach to you",
+      "reach you",
+      "contact",
+      "phone",
+      "whatsapp",
+      "email",
+      "call",
+      "message",
+      "connect",
+      "talk to you",
+      "instagram",
+      "social media"
+    ],
+    "answer": "You can reach FrameCraft Studio anytime on WhatsApp or call at +92-300-1234567, email us at hello@framecraftstudio.pk, or DM us on Instagram @framecraftstudio. We usually respond within 1–2 business hours."
+  },
+  {
+    "id": "faq-18",
+    "category": "location",
+    "question": "In which city is your office located and where is your studio?",
+    "keywords": [
+      "which city",
+      "city",
+      "located",
+      "office",
+      "location",
+      "address",
+      "where are you",
+      "studio address",
+      "visit"
+    ],
+    "answer": "Our main studio and office are located in Lahore (Gulberg III, Main Boulevard), equipped with a full indoor lighting setup. We also travel across Pakistan for destination weddings and outdoor shoots."
+  },
+  {
+    "id": "faq-19",
+    "category": "team",
+    "question": "Are you an individual photographer or a full creative team?",
+    "keywords": [
+      "team",
+      "individual",
+      "alone",
+      "solo",
+      "staff",
+      "crew",
+      "editors",
+      "founder",
+      "owner",
+      "how many people"
+    ],
+    "answer": "FrameCraft Studio is a full-service creative team led by our founder and lead visual director, supported by dedicated photographers, cinematographers, drone operators, and post-production editors."
+  },
+  {
+    "id": "faq-20",
+    "category": "team_preference",
+    "question": "Do you have both male and female photographers and videographers?",
+    "keywords": [
+      "female photographer",
+      "male photographer",
+      "lady photographer",
+      "female videographer",
+      "women shoot",
+      "gender",
+      "female crew",
+      "male or female"
+    ],
+    "answer": "Yes! We have both experienced male and female photographers and videographers on our team. If you prefer a female-only crew for bridal, family, or private events, just let us know while booking."
+  },
+  {
+    "id": "faq-21",
+    "category": "pricing",
+    "question": "What is your starting price range for photography and videography?",
+    "keywords": [
+      "starting price",
+      "price range",
+      "pricing",
+      "cost",
+      "rates",
+      "packages",
+      "charges",
+      "budget",
+      "how much",
+      "fee"
+    ],
+    "answer": "Our portrait and mini-shoot packages start from PKR 25,000, commercial brand and product shoots start from PKR 40,000, and full-day event photography & videography packages start from PKR 85,000. Custom packages are also available."
+  },
+  {
+    "id": "faq-22",
+    "category": "greetings",
+    "question": "Hi, hello, how are you?",
+    "keywords": [
+      "hi",
+      "hello",
+      "hey",
+      "assalam o alaikum",
+      "salam",
+      "good morning",
+      "good evening",
+      "how are you"
+    ],
+    "answer": "Hello! Welcome to FrameCraft Studio. I'm QueryCraft — ask me anything about our photography & videography packages, studio location, female/male crew options, delivery timelines, or how to book a shoot!"
+  }
+]
