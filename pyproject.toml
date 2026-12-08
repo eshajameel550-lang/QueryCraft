@@ -1,2 +1,13 @@
+[project]
+name = "querycraft"
+version = "1.0.0"
+description = "AI FAQ Agent for FrameCraft Studio"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+]
+
 [tool.vercel]
 entrypoint = "backend.app.main:app"
